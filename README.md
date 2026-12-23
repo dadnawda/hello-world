@@ -1,2 +1,5 @@
 # hello-world
-My first repository on GitHub
+
+我是马家祥，网络232班学生，学号 202230822。
+
+这是我的第一个 GitHub 仓库，主要用于练习 GitHub 的基本操作。
